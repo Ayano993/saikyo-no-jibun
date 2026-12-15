@@ -1,69 +1,42 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-14T20:30:11.900Z",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-15T20:46:14.663Z",
   "items": [
     {
-      "title": "「マーベル闘魂」，対戦バランスを調整するアップデートを配信。ランクマッチとカジュアルマッチでは，負けた側が次のステージを選択可能に",
-      "link": "https://www.4gamer.net/games/916/G091618/20261214042/",
-      "date": "2026-12-14T12:57:45.000Z",
-      "desc": "ソニー・インタラクティブエンタテインメントは本日（2026年12月14日），対戦格闘ゲーム「MARVELT&#333;kon:FightingSouls」でアップデートを配信し，11人のキャラクターのバーティカルアシストを調整した。ランクマッチとカジュアルマッチでは，負けた側が次",
+      "title": "「Halo: Campaign Evolved」，最大4人プレイの協力型PvE「Firefight」を本日実装。仲間と残機を共有し，全15ウェーブを生き延びろ",
+      "link": "https://www.4gamer.net/games/956/G095668/20261216002/",
+      "date": "2026-12-15T18:27:47.000Z",
+      "desc": "HaloStudiosは本日（2026年12月16日），FPS「Halo:CampaignEvolved」に，最大4人で遊べる協力型PvEモード「Firefight」を実装した。仲間と残機を共有して敵の波状攻撃をしのぐ「FirefightClassic」など，9種類のルールと10",
       "cat": "game",
       "source": "4Gamer",
       "lang": "ja"
     },
     {
-      "title": "レンタルサーバー大手「エックスサーバー」、申し込み殺到で“ゲーム向けVPS”の新規受付を停止。競合GMOの「ConoHa」受付停止も影響か",
-      "link": "https://automaton-media.com/articles/newsjp/20261214-484957/",
-      "date": "2026-12-14T13:20:43.000Z",
-      "desc": "エックスサーバーは12月14日、同社が提供するゲーム向けVPSサービス「XServer VPS for Game」の新規受付を一時停止したと発表した。",
+      "title": "『Vampire Survivors』新DLC「Final Update」発表、なんと『テラリア』とのコラボに。“最後のアプデ”が信用できないゲーム同士の夢の共演",
+      "link": "https://automaton-media.com/articles/newsjp/20261216-485165/",
+      "date": "2026-12-15T15:23:53.000Z",
+      "desc": "poncleは12月15日、『Vampire Survivors』向けのDLC「Final Update」を発表した。2027年2月に配信予定。",
       "cat": "game",
       "source": "AUTOMATON",
       "lang": "ja"
     },
     {
-      "title": "M!LKの夢がまた1つ実現、新曲「Lie Lie Lie」が佐野勇斗主演ドラマ主題歌に！配信リリースも決定",
-      "link": "https://natalie.mu/music/news/702804",
-      "date": "2026-12-14T20:00:00.000Z",
-      "desc": "M!LKの新曲「Lie Lie Lie」が、佐野勇斗が主演を務める日本テレビ系日曜ドラマ「ディアマミー 俺たちの母ちゃんは、殺された。」の主題歌に決定。1月18日に配信リリースされることが発表された。",
+      "title": "にしな、ドラマ「焼肉の女 綾門寺赤奈」主題歌を書き下ろし 主演の小芝風花「作品の世界観にぴったり」",
+      "link": "https://natalie.mu/music/news/703050",
+      "date": "2026-12-15T20:00:00.000Z",
+      "desc": "にしなが1月12日に放送がスタートするTBS系火曜ドラマ「焼肉の女 綾門寺赤奈」の主題歌を担当することが発表された。",
       "cat": "ent",
       "source": "音楽ナタリー",
       "lang": "ja"
     },
     {
-      "title": "ミユキ蜜蜂「春の嵐とモンスター」2027年TVアニメ化！嵐子役は上田麗奈、栢役は内山昂輝",
-      "link": "https://natalie.mu/comic/news/702839",
-      "date": "2026-12-14T16:04:00.000Z",
-      "desc": "ミユキ蜜蜂「春の嵐とモンスター」が、2027年にTVアニメ化決定。“ウルトラティザービジュアル”、“ウルトラティザーPV”が公開されたほか、春野嵐子役を上田麗奈、天峰栢役を内山昂輝が演じることが発表された。",
+      "title": "ドラマ「焼肉の女」絶妙な距離感のメインビジュアル、主題歌はにしなの書き下ろし新曲",
+      "link": "https://natalie.mu/comic/news/703035",
+      "date": "2026-12-15T20:00:00.000Z",
+      "desc": "佐藤ざくり原作によるドラマ「焼肉の女 綾門寺赤奈」が、2027年1月12日に放送スタート。メインビジュアルが公開された。",
       "cat": "ent",
       "source": "コミックナタリー",
       "lang": "ja"
-    },
-    {
-      "title": "Wanda Marasco e Francesca Scotti vincono il Premio Teramo 2026",
-      "link": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/14/wanda-marasco-e-francesca-scotti-vincono-il-premio-teramo-2026_e9bebfb6-88d2-4d03-aa94-75fb2df8f68e.html",
-      "date": "2026-12-14T18:49:17.000Z",
-      "desc": "Per un racconto inedito e nella nuova sezione raccolta edita",
-      "cat": "europe",
-      "source": "ANSA Cultura",
-      "lang": "it"
-    },
-    {
-      "title": "Art Bonus, all'Aquila confronto per la seconda tappa del tour nazionale",
-      "link": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/14/art-bonus-allaquila-confronto-per-la-seconda-tappa-del-tour-nazionale_19a884ae-3a35-48bd-9b81-22dc5660db9c.html",
-      "date": "2026-12-14T18:42:34.000Z",
-      "desc": "Marsilio, coinvolgere cittadini e imprese nella tutela del patrimonio abruzzese",
-      "cat": "europe",
-      "source": "ANSA Cultura",
-      "lang": "it"
-    },
-    {
-      "title": "Mix di anni '40 e '80 nella collezione Ferragamo pre fall 2027",
-      "link": "https://www.ansa.it/sito/notizie/cultura/moda/2026/12/14/mix-di-anni-40-e-80-nella-collezione-ferragamo-pre-fall-2027_65a1fc73-ede2-4a97-a711-82f291548934.html",
-      "date": "2026-12-14T18:38:19.000Z",
-      "desc": "Il direttore creativo Maximilian Davis interpreta i capi basici",
-      "cat": "europe",
-      "source": "ANSA Cultura",
-      "lang": "it"
     }
   ]
 }
