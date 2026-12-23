@@ -1,42 +1,69 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-22T20:54:08.956Z",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-23T21:09:30.155Z",
   "items": [
     {
-      "title": "実写映画「ゼルダの伝説」，初のトレイラーを公開。日本での劇場公開日は予定より1日早い2027年4月29日に",
-      "link": "https://www.4gamer.net/games/015/G101542/20261222058/",
-      "date": "2026-12-22T14:35:21.000Z",
-      "desc": "任天堂は本日（2026年12月22日），実写映画「ゼルダの伝説」のトレイラーを初公開した。本作では3つの力を象徴するゼルダ，ガノンドロフ，リンクの“覚醒”が描かれる。日本での劇場公開日は，これまでの予定より1日早い2027年4月29日だ。",
+      "title": "miHoYoの新作オープンワールドゲーム「Varsapura」，先輩警官「サユキ」の一日を収めたVlog風の映像を公開",
+      "link": "https://www.4gamer.net/games/963/G096332/20261223046/",
+      "date": "2026-12-23T11:36:59.000Z",
+      "desc": "miHoYoは本日，新作オープンワールドゲーム「Varsapura」のVlog風の映像を公開した。主人公の先輩にあたる警官「サユキ」の一日を通して，本作の舞台となる街の様子を紹介している。",
       "cat": "game",
       "source": "4Gamer",
       "lang": "ja"
     },
     {
-      "title": "高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円のゲーム",
-      "link": "https://automaton-media.com/articles/newsjp/20261223-486528/",
-      "date": "2026-12-22T16:00:03.000Z",
-      "desc": "Epic Gamesストアにて12月23日、『ダンジョンクロウラー幸運ウサギと魔法の爪』の無料配布が開始された。",
+      "title": "骨董品配置ローグライク『Fortune Seller』24時間限定で無料配布中、Epic Gamesストアにて。今年出た新作、いまだけ無料",
+      "link": "https://automaton-media.com/articles/newsjp/egs-20261224-486796/",
+      "date": "2026-12-23T16:00:20.000Z",
+      "desc": "Epic Gamesストアにて12月24日、『Fortune Seller』の無料配布が開始された。",
       "cat": "game",
       "source": "AUTOMATON",
       "lang": "ja"
     },
     {
-      "title": "Ayumu ImazuとKAITO「結び」をコラボパフォーマンス、「夜の音」初の1時間スペシャル",
-      "link": "https://natalie.mu/music/news/704266",
-      "date": "2026-12-22T20:00:00.000Z",
-      "desc": "Ayumu ImazuとKAITOが、12月29日に日本テレビで放送される音楽番組「夜の音 -TOKYO MIDNIGHT MUSIC-」初の1時間スペシャルに出演する。",
+      "title": "「今年イチバン聴いた歌 2026」タイムテーブル発表！M!LK、大森元貴、timelesz、BE:FIRST、イコラブ、HANAらの登場時間は",
+      "link": "https://natalie.mu/music/news/704494",
+      "date": "2026-12-23T20:00:00.000Z",
+      "desc": "12月28日17:30から5時間半にわたって生放送される日本テレビ系音楽特番「発表！今年イチバン聴いた歌～年間ミュージックアワード2026～」のタイムテーブルが発表された。",
       "cat": "ent",
       "source": "音楽ナタリー",
       "lang": "ja"
     },
     {
-      "title": "アニメ「チー付与」“半グレ編”製作決定、記念ビジュアル&業務用餅のイラスト公開",
-      "link": "https://natalie.mu/comic/news/704242",
-      "date": "2026-12-22T15:30:00.000Z",
-      "desc": "六志麻あさ、業務用餅原作によるTVアニメ「追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～」の続編として、「半グレ編」の製作が決定。",
+      "title": "アニメ「転生したら剣でした」第3期制作決定、記念イラストに謎の人物",
+      "link": "https://natalie.mu/comic/news/704451",
+      "date": "2026-12-23T15:30:00.000Z",
+      "desc": "TVアニメ「転生したら剣でした」第3期の制作が決定した。",
       "cat": "ent",
       "source": "コミックナタリー",
       "lang": "ja"
+    },
+    {
+      "title": "Mentana conduce il suo ultimo TgLa7: \"Fiero della nostra libertà\"",
+      "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_0b002654-7187-41d2-a0d8-ae29a40aede4.html",
+      "date": "2026-12-23T20:21:42.000Z",
+      "desc": "Il direttore saluta dopo 16 anni: \"Questo tg non ha avuto nessun servizio commissionato\"",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
+    },
+    {
+      "title": "La figlia di Sergio Leone ricorda Clint Eastwood e i silenzi sul set",
+      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/la-figlia-di-sergio-leone-ricorda-clint-eastwood-e-i-silenzi-sul-set_3d3cb000-b8d6-49c7-8da2-4faf39a73995.html",
+      "date": "2026-12-23T16:08:30.000Z",
+      "desc": "Raffaella, 'un incontro straordinario di quelli che cambiano la vita'",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
+    },
+    {
+      "title": "Weekend Cinema, a Natale le commedie di Miniero e Milani sfidano blockbuster Usa",
+      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/ansa-weekend-cinema-a-natale-le-commedie-di-miniero-e-milani-sfidano-blockbuster-usa_570abb54-52b3-4d14-9d45-11652456ddd2.html",
+      "date": "2026-12-23T15:32:25.000Z",
+      "desc": "Scendono in campo 'Bentornati al Sud' e 'Salute!'",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
     }
   ]
 }
