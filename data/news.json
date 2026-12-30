@@ -1,42 +1,69 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-29T20:41:41.151Z",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-30T21:12:46.495Z",
   "items": [
     {
-      "title": "「4Gamer歌謡祭 2026」が開幕。アーティスト80組・約470名によるステージと一部出演者からのコメントをお届け",
-      "link": "https://www.4gamer.net/games/056/G105650/20261208039/",
-      "date": "2026-12-29T15:00:00.000Z",
-      "desc": "年の瀬といえば，歌番組！ というわけで今年も「4Gamer歌謡祭」，開幕です。アイドルもバンドもVTuberも，キャラクターたちのコメントと一緒に全6部でお届け。こたつでみかんを食べながら，のんびり最後までお付き合いください！",
+      "title": "「めっちゃカメレオン」，2026年度の販売本数が2200万本を突破。LEMORION氏は新たな対戦ゲームを開発中",
+      "link": "https://www.4gamer.net/games/007/G100712/20261230002/",
+      "date": "2026-12-30T08:41:46.000Z",
+      "desc": "ゲーム開発者のLEMORION氏は本日（2026年12月30日），かくれんぼゲーム「めっちゃカメレオン」の販売本数が2200万本を突破したと，自身のXで発表した。2027年には，対応機種の追加や各種イベントの開催を予定しているとのこと。また，同氏が新たな対戦ゲームを開発中であるこ",
       "cat": "game",
       "source": "4Gamer",
       "lang": "ja"
     },
     {
-      "title": "最大4人協力・サル使役サバイバルクラフト『The Survivalists』24時間限定で無料配布中、Epic Gamesストアにて。定価2570円のゲーム",
-      "link": "https://automaton-media.com/articles/newsjp/20261229-487790/",
-      "date": "2026-12-29T16:01:12.000Z",
-      "desc": "Epic Gamesストアにて12月30日、『The Survivalists』の無料配布が開始された。",
+      "title": "ヤドカリソウルライク『Another Crab’s Treasure』が24時間限定で無料配布中、Epic Gamesストアにて。定価3300円の人気ゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/20261231-487913/",
+      "date": "2026-12-30T16:00:13.000Z",
+      "desc": "Epic Gamesストアにて12月31日、『Another Crab's Treasure』の無料配布が開始された。配布期間は1月1日午前1時まで。",
       "cat": "game",
       "source": "AUTOMATON",
       "lang": "ja"
     },
     {
-      "title": "Hey! Say! JUMPの20周年サプライズ第1弾は初スタジアムツアー「来年1年は恩返しする時間」",
-      "link": "https://natalie.mu/music/news/705469",
-      "date": "2026-12-29T19:00:00.000Z",
-      "desc": "Hey! Say! JUMPのドームツアー「Hey! Say! JUMP DOME TOUR 2026-2027 Juliet」の東京・東京ドーム公演が昨日12月29日に開幕。このライブの中で、来年初夏に20周年を記念したグループ初のスタジアムツアーを行うことが発表された。",
+      "title": "「紅白歌合戦2026」タイムテーブル発表！EBiDAN、モナキ、イコラブ、ちいかわ、ILLITらの登場時間帯が明らかに",
+      "link": "https://natalie.mu/music/news/705566",
+      "date": "2026-12-30T14:34:00.000Z",
+      "desc": "明日12月31日19:20よりNHK総合ほかで放送される「第77回NHK紅白歌合戦」のタイムテーブルが公開された。",
       "cat": "ent",
       "source": "音楽ナタリー",
       "lang": "ja"
     },
     {
-      "title": "「サイバーフォーミュラ」VRChatでバーチャル展示会、マシンやサーキットを間近で体感",
-      "link": "https://natalie.mu/comic/news/705459",
-      "date": "2026-12-29T12:37:00.000Z",
-      "desc": "アニメ「新世紀GPXサイバーフォーミュラ」の35周年を記念したバーチャル展示会が、2027年1月9日からVRChat内のAnique Museumで開催される。",
+      "title": "惜別～2026年に完結したおもな長期連載マンガ～",
+      "link": "https://natalie.mu/comic/column/702747",
+      "date": "2026-12-30T10:00:00.000Z",
+      "desc": "2026年も年の瀬を迎え、残すところあとわずか。今年もさまざまなマンガの連載が開始され、そして完結した。この記事では年内に完結したマンガから、5年以上連載された作品をおもな長期連載としてピックアップ。40年以上連載されていた長編やTVアニメなどが大いに話題になったものまで、全96",
       "cat": "ent",
       "source": "コミックナタリー",
       "lang": "ja"
+    },
+    {
+      "title": "Umbria Jazz Winter al via, Orvieto si accende di musica",
+      "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/30/umbria-jazz-winter-al-via-orvieto-si-accende-di-musica_d55b8c75-4644-4a49-b160-a8a12a16b692.html",
+      "date": "2026-12-30T19:09:35.000Z",
+      "desc": "Pagnotta: 'Un successo sin dall'inizio'",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
+    },
+    {
+      "title": "Riprende l'attività del teatro Quirino di Roma",
+      "link": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/riprende-lattivita-del-teatro-quirino-di-roma_5be25e49-cc7e-4f11-ad3b-10d7eb326102.html",
+      "date": "2026-12-30T19:00:51.000Z",
+      "desc": "L'annuncio dell'assessore Smeriglio, \"ok dalla Commissione vigilanza, sicurezza garantita\"",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
+    },
+    {
+      "title": "Le stelle del cinema al Capodanno di 'Capri, Hollywood'",
+      "link": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/le-stelle-del-cinema-al-capodanno-di-capri-hollywood_ecd315e3-41a3-444c-af78-c1b188198035.html",
+      "date": "2026-12-30T18:49:35.000Z",
+      "desc": "Anche Phil Palmer e Moustapha Mbengue con Lembo, al festival Hardwicke a Bae Doo-na",
+      "cat": "europe",
+      "source": "ANSA Cultura",
+      "lang": "it"
     }
   ]
 }
